@@ -1,0 +1,1 @@
+Original versions by Matias Munoz, who developed the template for the app and the original stop-flow script. Michael Reichert modified stop-flow script, and used the template to create the flow-thru and stop-flow-temperature versions. Additional edits by Rachel Jacks.
